@@ -1,7 +1,7 @@
 # 대용량 전처리 데이터
 X_preprocessed_*.csv
 
-# Part A 중간산출물 (이 노트북에서 사용하지 않음)
+# 모델링으로 생성된 csv - 이 노트북에서 사용 x
 evaluation_final_half.csv
 feature_importance_*.csv
 hyperparams_final_half.csv
@@ -17,9 +17,6 @@ model_probabilities_final.csv
 mlflow.db
 mlruns/
 mlartifacts/
-
-# 생성 이미지 (노트북 재실행으로 생성 가능)
-*.png
 
 # macOS
 __MACOSX/
