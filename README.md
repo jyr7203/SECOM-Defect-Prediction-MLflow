@@ -7,7 +7,7 @@
 | 항목 | 내용 |
 |------|------|
 | 데이터 | [UCI SECOM Dataset](https://archive.ics.uci.edu/dataset/179/secom) (반도체 공정 센서 446개 피처, 1567 샘플) |
-| 분할 방식 | 시간순(timeseries) 분할 — 앞 50% 학습 / 뒤 50% 검증 (누수 방지) |
+| 분할 방식 | 시간순(timeseries) 1:1 학습, 검증셋 분할 |
 | 비교 모델 | RandomForest · LightGBM · CatBoost |
 | 선정 기준 | 비용 최소 (`total_cost = FN×100 + FP×10`, FN:FP = 10:1) → 동률 시 recall 우선 |
 | 최종 모델 | **RandomForest** (threshold=0.16, recall=0.933, 총비용=1180) |
@@ -23,13 +23,13 @@
 
 ```
 ├── SECOM_불량예측_비용최적화_MLflow.ipynb   # 메인 노트북
-├── probabilities_final_half.csv           # 3모델 예측 확률 (입력 데이터)
+├── probabilities_final_half.csv           # 모델별 예측 확률 (입력 데이터)
 ├── model_comparison_timesplit.csv         # 모델 비교 결과 (노트북 출력)
 ├── requirements.txt
 └── .gitignore
 ```
 
-> `X_preprocessed_final_half.csv`(전처리 데이터, 4.9MB)는 용량 문제로 미포함.
+> `X_preprocessed_final_half.csv`는 미포함.
 > UCI SECOM 원본 데이터를 전처리하여 생성하거나, 별도로 준비해야 합니다.
 
 ## 실행 방법
