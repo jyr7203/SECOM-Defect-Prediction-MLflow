@@ -1,0 +1,36 @@
+# 대용량 전처리 데이터
+X_preprocessed_*.csv
+
+# Part A 중간산출물 (이 노트북에서 사용하지 않음)
+evaluation_final_half.csv
+feature_importance_*.csv
+hyperparams_final_half.csv
+model_hyperparams.csv
+model_comparison_final.csv
+model_comparison_RF_CatBoost.csv
+model_probabilities_final.csv
+
+# 학습된 모델 바이너리
+*.pkl
+
+# MLflow 로컬 DB & 실행 로그
+mlflow.db
+mlruns/
+mlartifacts/
+
+# 생성 이미지 (노트북 재실행으로 생성 가능)
+*.png
+
+# macOS
+__MACOSX/
+.DS_Store
+
+# 기타
+*.bat
+*.pdf
+ch2.Handling_containers/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
